@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vietnamese Translation"
+  short_description: "Translate and review Vietnamese text, Word files, and PDFs"
+  default_prompt: "Use $vietnamese-translation to translate this file into Vietnamese, flag unclear passages, and return a Word document or PDF based on the source format."
