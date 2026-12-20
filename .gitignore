@@ -1,0 +1,8 @@
+# Local translation documents (never commit or push)
+input/
+output/
+
+# Temporary Office / OS files
+~$*
+.DS_Store
+Thumbs.db
